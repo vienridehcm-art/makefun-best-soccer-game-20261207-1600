@@ -1,8 +1,8 @@
 # makefun-best-soccer-game-20261207-1600
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/vienridehcm-art/makefun-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/vienridehcm-art/makefun-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/vienridehcm-art/makefun-best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/vienridehcm-art/makefun-best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Harbour Cup Soccer — a complete original five-a-side football match: Harbour Reds versus Bay Blues, two 45-minute halves on a striped pitch, with passing, pressing, charged shots that rise, a diving goalkeeper, stamina and sprinting, kick-offs after every goal, throw-ins, corners and goal kicks, a cheering crowd, and a full-time result screen. Press C on the title screen for the Harbour Cup: four teams (Harbour Reds, Bay Blues, Cliff Greens, Quay Purples), a semi-final and a final on a bracket, and a trophy screen when the Reds lift the cup. All art is drawn in code and all sound is made with WebAudio — no files, no network.
 
